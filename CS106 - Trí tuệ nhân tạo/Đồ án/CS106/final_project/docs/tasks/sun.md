@@ -1,0 +1,24 @@
+# Sun Occlusion Task
+
+- [x] Classify request and route expertise
+  - Applied `@game-developer` for Three.js scene behavior
+  - Applied `@frontend-specialist` for visual/browser interaction behavior
+- [x] Review project rules and relevant skills
+  - Read `AGENTS.md`, `intelligent-routing`, `clean-code`, `brainstorming`, `systematic-debugging`, `parallel-agents`, `frontend-design`, and `game-development`
+- [x] Inspect current sun/cloud implementation
+  - `webdemouit/src/main.js` renders the sun as independent sprites/glow
+  - Clouds are sprites under `dayAtmosphere.cloudPivot`
+  - Previous logic kept the sun visually whole even when a cloud overlapped it
+- [x] Implement cloud occlusion fix
+  - Add screen-space overlap calculation between sun and cloud puff sprites
+  - Render cloud puffs in front of the sun layer so overlap looks like actual cover
+  - Keep sun core/source brightness close to the original look
+  - Only soften glow/beams/god-rays slightly while clouds overlap
+- [x] Roll back failed starburst experiment
+  - Removed `sunCoronaRays` and `createSunStarburstTexture`
+  - Restored the softer stable glow/ray values
+  - Kept raised sun position and occlusion-linked shadow softening
+- [x] Verify available checks
+  - `node --check src/main.js` passed after rollback
+  - `sunCoronaRays`, `createSunStarburstTexture`, and `const rayCount = 34` are no longer present
+  - final visual confirmation is manual

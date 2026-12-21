@@ -1,0 +1,62 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
+*.suo
+*.user
+.vs/
+.vscode/
+
+# Build outputs, caches, and virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+target/
+.next/
+coverage/
+out/
+x64/
+Debug/
+Release/
+
+# Binaries, weights, datasets, archives, and secrets
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.class
+*.pyc
+*.pdb
+*.ilk
+*.ipch
+*.parquet
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+*.weights
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.env
+*.secret
+*.pem
+*.key
+
+# Office temporary files and duplicate downloads
+~$*
+*(1).*
+*(2).*
+Copy of *
