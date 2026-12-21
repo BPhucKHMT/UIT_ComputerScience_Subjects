@@ -1,0 +1,11 @@
+# Secret
+.env
+
+# SQLite Cache
+query_cache.db
+
+# Webstorm IDE
+.idea/
+
+# Python ignore
+__pycache__/
