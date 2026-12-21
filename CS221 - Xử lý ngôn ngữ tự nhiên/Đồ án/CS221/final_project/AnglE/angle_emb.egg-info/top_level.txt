@@ -1,4 +1,0 @@
-angle_emb
-assets
-docs
-scripts
