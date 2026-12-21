@@ -4,6 +4,20 @@
 
 Tài liệu được tuyển chọn từ các thư mục môn học và repository công khai có liên quan đến học phần UIT. Tên môn được đối chiếu với [danh mục môn học của UIT](https://daa.uit.edu.vn/danh-muc-mon-hoc-dai-hoc). Thứ tự học kỳ là bản tham khảo; chương trình có thể khác theo khóa tuyển sinh.
 
+## Cấu trúc thư mục
+
+Mỗi môn học nằm trong thư mục `<MÃ_MÔN> - <Tên môn>`; bên trong chỉ tạo nhóm nào thực sự có tài liệu:
+
+| Nhóm | Nội dung |
+| --- | --- |
+| `Bài giảng` | Slide, giáo trình, note lý thuyết, notebook minh họa bài giảng |
+| `Thực hành` | Bài tập tuần, lab, bài tập về nhà, wecode, bài tập trên lớp |
+| `Đồ án` | Đồ án môn học, báo cáo cuối kỳ, code đồ án |
+| `Đề thi` | Đề giữa kỳ, cuối kỳ, đề tham khảo, tài liệu ôn tập |
+| `Đề cương` | Đề cương chi tiết môn học |
+
+Mã môn được xác định theo nội dung tài liệu thực tế (không theo tên thư mục gốc trên máy), đối chiếu với danh mục của UIT.
+
 ## Bảng tham khảo chương trình KHMT
 
 ### 🚩 Lưu ý
