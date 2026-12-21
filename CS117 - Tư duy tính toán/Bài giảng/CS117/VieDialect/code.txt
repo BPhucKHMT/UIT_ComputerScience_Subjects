@@ -1,0 +1,87 @@
+import streamlit as st
+import os
+from dotenv import load_dotenv
+from main_VieDialect import GeminiDialectTranslator
+from TextToSpeech import zalo_tts
+from TextToSpeech import normalize_text
+import tempfile
+from TextToSpeech_Google import google_tts
+
+load_dotenv()
+api_key = os.getenv("API_KEY")
+
+translator = GeminiDialectTranslator(
+    api_key=api_key,
+    dictionary_path="dictionary.json"
+)
+
+st.title("D?ch ph??ng ng? Qu?ng Bình sang ti?ng ph? thông (Google TTS)")
+
+input_text = st.text_area("Nh?p v?n b?n ti?ng Qu?ng Bình:", height=150)
+
+if st.button("D?ch và phát âm"):
+    if not input_text.strip():
+        st.warning("Vui lòng nh?p v?n b?n c?n d?ch.")
+    else:
+        with st.spinner("?ang x? lý..."):
+            result = translator.translate({"text_to_translate": input_text})
+            translated = result["translated_text"]
+
+            if translated:
+                st.subheader("K?t qu? d?ch:")
+                st.success(translated)
+                try:
+                    audio_bytes = google_tts(translated)
+                    with tempfile.NamedTemporaryFile(delete=False, suffix=".mp3") as tmpfile:
+                        tmpfile.write(audio_bytes)
+                        st.audio(tmpfile.name, format="audio/mp3")
+                except Exception as e:
+                    st.error(f"L?i phát âm: {e}")
+            else:
+                st.error("Không có k?t qu? d?ch.")
+
+
+
+import streamlit as st
+import os
+from dotenv import load_dotenv
+from main_VieDialect import GeminiDialectTranslator
+from TextToSpeech import zalo_tts
+from TextToSpeech import normalize_text
+import tempfile
+
+load_dotenv()
+api_key = os.getenv("API_KEY")
+
+translator = GeminiDialectTranslator(
+    api_key=api_key,
+    dictionary_path="dictionary.json"
+)
+
+st.title("D?ch ph??ng ng? Qu?ng Bình sang ti?ng ph? thông v?i gi?ng Zalo")
+
+input_text = st.text_area("Nh?p v?n b?n ti?ng Qu?ng Bình:", height=150)
+
+if st.button("D?ch và phát âm"):
+    if not input_text.strip():
+        st.warning("Vui lòng nh?p v?n b?n c?n d?ch.")
+    else:
+        with st.spinner("?ang x? lý..."):
+            result = translator.translate({"text_to_translate": input_text})
+            translated = result["translated_text"]
+            #translated = normalize_text(translated) if translated else None # chu?n hóa câu
+
+            if translated:
+                st.subheader("K?t qu? d?ch:")
+                st.success(translated)
+                try:
+                    audio_bytes = zalo_tts(translated)
+                    if not audio_bytes or len(audio_bytes) < 1000:  # file nh? h?n 1KB thì kh? n?ng l?i
+                     raise ValueError("T?p tin âm thanh không h?p l? ho?c r?ng.")
+                    with tempfile.NamedTemporaryFile(delete=False, suffix=".mp3") as tmpfile:
+                        tmpfile.write(audio_bytes)
+                        st.audio(tmpfile.name, format="audio/mp3")
+                except Exception as e:
+                    st.error(f"L?i phát âm: {e}")
+            else:
+                st.error("Không có k?t qu? d?ch.")

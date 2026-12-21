@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Three.js Transform Controls</title>
+    <meta name="description" content="Three.js object transform and camera control demo.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        html, body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            overflow: hidden;
+            font-family: sans-serif;
+        }
+ 
+        #webgl {
+            width: 100%;
+            height: 100%;
+        }
+
+        .controls {
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            z-index: 10;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            max-width: min(920px, calc(100% - 20px));
+            padding: 10px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.9);
+        }
+
+        .button {
+            background-color: crimson;
+            border: none;
+            color: white;
+            padding: 10px 16px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .button2 {
+            background-color: lightsalmon;
+            color: #1c1c1c;
+        }
+
+        .button3 {
+            background-color: seagreen;
+        }
+
+        .button4 {
+            background-color: midnightblue;
+        }
+
+        .controls input {
+            width: 96px;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div id="webgl"></div>
+
+    <div class="controls">
+        <button id="rotateLeftButton" class="button">Rotate Left</button>
+        <button id="rotateRightButton" class="button">Rotate Right</button>
+        <button id="rotateUpButton" class="button">Rotate Up</button>
+        <button id="rotateDownButton" class="button">Rotate Down</button>
+
+        <button id="scaleIncreaseButton" class="button button2">Scale Increase</button>
+        <button id="scaleDecreaseButton" class="button button2">Scale Decrease</button>
+
+        <button id="translateLeftButton" class="button button3">Translate Left</button>
+        <button id="translateRightButton" class="button button3">Translate Right</button>
+        <button id="translateUpButton" class="button button3">Translate Up</button>
+        <button id="translateDownButton" class="button button3">Translate Down</button>
+
+        <input type="number" id="cameraX" placeholder="Camera X" step="0.1">
+        <input type="number" id="cameraY" placeholder="Camera Y" step="0.1">
+        <input type="number" id="cameraZ" placeholder="Camera Z" step="0.1">
+        <input type="number" id="lookAtX" placeholder="LookAt X" step="0.1">
+        <input type="number" id="lookAtY" placeholder="LookAt Y" step="0.1">
+        <input type="number" id="lookAtZ" placeholder="LookAt Z" step="0.1">
+        <button id="changeCameraButton" class="button button4">Change Camera</button>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
