@@ -1,0 +1,64 @@
+.eke-wrapper {
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.controls label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.eke-triangle {
+  position: relative;
+  border-left: 2px solid black;
+  border-bottom: 2px solid black;
+  width: 250px;
+  height: 250px;
+}
+
+.mark {
+  position: absolute;
+  display: flex;
+  align-items: center;
+}
+
+.mark-line {
+  width: 2px;
+  background-color: black;
+}
+
+.mark-label {
+  font-size: 12px;
+  margin-left: 4px;
+  position: absolute;
+  white-space: nowrap;
+}
+
+.eke-triangle {
+  position: relative;
+  border-left: 2px solid black;
+  border-bottom: 2px solid black;
+}
+
+.hypotenuse {
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.eke-triangle .inner-triangle {
+position: absolute;
+  top: 100px;
+  left: 0;
+  pointer-events: none;
+  
+}

@@ -1,0 +1,50 @@
+.ruler-wrapper {
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.controls {
+  margin-bottom: 10px;
+  display: flex;
+  gap: 20px;
+}
+
+.controls label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.ruler {
+  position: relative;
+  height: 100px;
+  background-color: #fff;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+  margin-top: 10px;
+}
+
+
+.mark-line {
+  width: 2px;
+  background-color: black;
+}
+
+.mark {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  flex-direction: column-reverse; /* label nằm dưới vạch */
+  align-items: center;
+}
+
+
+.mark-label {
+  font-size: 12px;
+  margin-top: 4px;
+  transform: translateX(-80%);
+  position: absolute;
+  top: 100%;
+  left:50%;
+}
+
