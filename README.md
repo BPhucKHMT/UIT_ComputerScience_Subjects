@@ -1,5 +1,12 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-dark.svg"><img src=".github/assets/header.svg" width="100%" alt="© University of Information Technology (VNUHCM-UIT) · Tài liệu môn học Khoa học Máy tính"></picture></p>
 
+<h1 align="center">Tài liệu môn học Khoa học Máy tính UIT<br><sub>UIT Computer Science Subjects</sub></h1>
+
+<p align="center">
+Tổng hợp <b>bài giảng, bài thực hành (lab), đồ án và đề thi</b> của <b>33 môn</b> ngành <b>Khoa học Máy tính (KHMT)</b> tại <b>Trường Đại học Công nghệ Thông tin, ĐHQG-HCM (UIT)</b>, sắp theo mã môn: IT001 Nhập môn lập trình, IT003 Cấu trúc dữ liệu và giải thuật, CS112 Phân tích và thiết kế thuật toán, CS115 Toán cho Khoa học Máy tính, CS116 Lập trình Python cho Máy học, CS221 Xử lý ngôn ngữ tự nhiên, CS231 Nhập môn Thị giác máy tính, CS431 Các kĩ thuật học sâu và ứng dụng, MA003 Đại số tuyến tính, MA005 Xác suất thống kê và nhiều môn khác.<br>
+<i>Lecture notes, labs, course projects and past exams for Computer Science students at the University of Information Technology (UIT), VNU-HCM.</i>
+</p>
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/note-dark.svg"><img src=".github/assets/note.svg" width="100%" alt="⛔ Bộ tài liệu chỉ mang tính chất tham khảo và không nên được dùng thay thế cho các bài nộp cho môn học. ⛔"></picture></p>
 
 <p align="center">
