@@ -104,6 +104,94 @@ Mã môn được xác định theo nội dung tài liệu thực tế (không t
 
 <img src=".github/assets/divider.svg" width="100%" alt="">
 
+## Bảng điểm
+
+Bảng điểm của mình qua 6 học kỳ ở UIT, chép từ bảng điểm chính thức của trường. Điểm trung bình tích lũy **9.33/10**, **125** tín chỉ tích lũy.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/grades-summary-dark.svg"><img src=".github/assets/grades-summary.svg" width="100%" alt="Điểm trung bình tích lũy 9.33/10, Xuất sắc, 125 tín chỉ tích lũy"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/grades-sheet-dark.svg"><img src=".github/assets/grades-sheet.svg" width="100%" alt="Bảng điểm chi tiết theo từng học kỳ"></picture></p>
+
+<details>
+<summary><b>Xem bảng điểm dạng chữ</b></summary>
+
+
+**HK1 · 2023–2024**: 18 tín chỉ, điểm trung bình **8.97**
+
+| Mã môn | Tên môn học | Tín chỉ | Điểm |
+| --- | --- | :---: | :---: |
+| CS005 | Giới thiệu ngành Khoa học Máy tính | 1 | 9.3 |
+| ENG01 | Anh văn 1 | – | M |
+| ENG02 | Anh văn 2 | – | M |
+| ENG03 | Anh văn 3 | 4 | 7.7 |
+| [IT001](IT001%20-%20Nh%E1%BA%ADp%20m%C3%B4n%20l%E1%BA%ADp%20tr%C3%ACnh) | Nhập môn lập trình | 4 | 9 |
+| [MA003](MA003%20-%20%C4%90%E1%BA%A1i%20s%E1%BB%91%20tuy%E1%BA%BFn%20t%C3%ADnh) | Đại số tuyến tính | 3 | 10 |
+| [MA006](MA006%20-%20Gi%E1%BA%A3i%20t%C3%ADch) | Giải tích | 4 | 10 |
+| [SS006](SS006%20-%20Ph%C3%A1p%20lu%E1%BA%ADt%20%C4%91%E1%BA%A1i%20c%C6%B0%C6%A1ng) | Pháp luật đại cương | 2 | 7.7 |
+
+**HK2 · 2023–2024**: 23 tín chỉ, điểm trung bình **9.5**
+
+| Mã môn | Tên môn học | Tín chỉ | Điểm |
+| --- | --- | :---: | :---: |
+| [IT002](IT002%20-%20L%E1%BA%ADp%20tr%C3%ACnh%20h%C6%B0%E1%BB%9Bng%20%C4%91%E1%BB%91i%20t%C6%B0%E1%BB%A3ng) | Lập trình hướng đối tượng | 4 | 9.9 |
+| [IT003](IT003%20-%20C%E1%BA%A5u%20tr%C3%BAc%20d%E1%BB%AF%20li%E1%BB%87u%20v%C3%A0%20gi%E1%BA%A3i%20thu%E1%BA%ADt) | Cấu trúc dữ liệu và giải thuật | 4 | 9.2 |
+| [IT012](IT012%20-%20T%E1%BB%95%20ch%E1%BB%A9c%20v%C3%A0%20C%E1%BA%A5u%20tr%C3%BAc%20M%C3%A1y%20t%C3%ADnh%20II) | Tổ chức và cấu trúc máy tính 2 | 4 | 9.9 |
+| [MA004](MA004%20-%20C%E1%BA%A5u%20tr%C3%BAc%20r%E1%BB%9Di%20r%E1%BA%A1c) | Cấu trúc rời rạc | 4 | 9.9 |
+| [MA005](MA005%20-%20X%C3%A1c%20su%E1%BA%A5t%20th%E1%BB%91ng%20k%C3%AA) | Xác suất thống kê | 3 | 10 |
+| [SS009](SS009%20-%20Ch%E1%BB%A7%20ngh%C4%A9a%20x%C3%A3%20h%E1%BB%99i%20khoa%20h%E1%BB%8Dc) | Chủ nghĩa xã hội khoa học | 2 | 8 |
+| [SS010](SS010%20-%20L%E1%BB%8Bch%20s%E1%BB%AD%20%C4%90%E1%BA%A3ng%20C%E1%BB%99ng%20s%E1%BA%A3n%20Vi%E1%BB%87t%20Nam) | Lịch sử Đảng Cộng sản Việt Nam | 2 | 8.5 |
+
+**HK1 · 2024–2025**: 19 tín chỉ, điểm trung bình **8.66**
+
+| Mã môn | Tên môn học | Tín chỉ | Điểm |
+| --- | --- | :---: | :---: |
+| [CS115](CS115%20-%20To%C3%A1n%20cho%20Khoa%20h%E1%BB%8Dc%20M%C3%A1y%20t%C3%ADnh) | Toán cho khoa học máy tính | 4 | 9.4 |
+| [IT004](IT004%20-%20C%C6%A1%20s%E1%BB%9F%20d%E1%BB%AF%20li%E1%BB%87u) | Cơ sở dữ liệu | 4 | 8.1 |
+| [IT005](IT005%20-%20Nh%E1%BA%ADp%20m%C3%B4n%20m%E1%BA%A1ng%20m%C3%A1y%20t%C3%ADnh) | Nhập môn mạng máy tính | 4 | 9.4 |
+| [IT007](IT007%20-%20H%E1%BB%87%20%C4%91i%E1%BB%81u%20h%C3%A0nh) | Hệ điều hành | 4 | 8.6 |
+| [SS007](SS007%20-%20Tri%E1%BA%BFt%20h%E1%BB%8Dc%20M%C3%A1c%20%E2%80%93%20L%C3%AAnin) | Triết học Mác – Lênin | 3 | 7.5 |
+
+**HK2 · 2024–2025**: 18 tín chỉ, điểm trung bình **9.38**
+
+| Mã môn | Tên môn học | Tín chỉ | Điểm |
+| --- | --- | :---: | :---: |
+| [CS112](CS112%20-%20Ph%C3%A2n%20t%C3%ADch%20v%C3%A0%20thi%E1%BA%BFt%20k%E1%BA%BF%20thu%E1%BA%ADt%20to%C3%A1n) | Phân tích và thiết kế thuật toán | 4 | 9.3 |
+| [CS117](CS117%20-%20T%C6%B0%20duy%20t%C3%ADnh%20to%C3%A1n) | Tư duy tính toán | 4 | 9.8 |
+| [CS231](CS231%20-%20Nh%E1%BA%ADp%20m%C3%B4n%20Th%E1%BB%8B%20gi%C3%A1c%20m%C3%A1y%20t%C3%ADnh) | Nhập môn thị giác máy tính | 4 | 9.2 |
+| [SE104](SE104%20-%20Nh%E1%BA%ADp%20m%C3%B4n%20C%C3%B4ng%20ngh%E1%BB%87%20ph%E1%BA%A7n%20m%E1%BB%81m) | Nhập môn Công nghệ phần mềm | 4 | 9.5 |
+| [SS008](SS008%20-%20Kinh%20t%E1%BA%BF%20ch%C3%ADnh%20tr%E1%BB%8B%20M%C3%A1c%20%E2%80%93%20L%C3%AAnin) | Kinh tế chính trị Mác – Lênin | 2 | 8.8 |
+
+**HK1 · 2025–2026**: 23 tín chỉ, điểm trung bình **9.75**
+
+| Mã môn | Tên môn học | Tín chỉ | Điểm |
+| --- | --- | :---: | :---: |
+| [CS116](CS116%20-%20L%E1%BA%ADp%20tr%C3%ACnh%20Python%20cho%20M%C3%A1y%20h%E1%BB%8Dc) | Lập trình Python cho máy học | 4 | 10 |
+| [CS221](CS221%20-%20X%E1%BB%AD%20l%C3%BD%20ng%C3%B4n%20ng%E1%BB%AF%20t%E1%BB%B1%20nhi%C3%AAn) | Xử lý ngôn ngữ tự nhiên | 4 | 10 |
+| [CS331](CS331%20-%20Th%E1%BB%8B%20gi%C3%A1c%20m%C3%A1y%20t%C3%ADnh%20n%C3%A2ng%20cao) | Thị giác máy tính nâng cao | 4 | 9.7 |
+| [CS406](CS406%20-%20X%E1%BB%AD%20l%C3%BD%20%E1%BA%A3nh%20v%C3%A0%20%E1%BB%A9ng%20d%E1%BB%A5ng) | Xử lý ảnh và ứng dụng | 4 | 9.7 |
+| [CS431](CS431%20-%20C%C3%A1c%20k%C4%A9%20thu%E1%BA%ADt%20h%E1%BB%8Dc%20s%C3%A2u%20v%C3%A0%20%E1%BB%A9ng%20d%E1%BB%A5ng) | Các kĩ thuật học sâu và ứng dụng | 3 | 9.9 |
+| PE231 | Giáo dục thể chất 1 | – | 7 |
+| [SS003](SS003%20-%20T%C6%B0%20t%C6%B0%E1%BB%9Fng%20H%E1%BB%93%20Ch%C3%AD%20Minh) | Tư tưởng Hồ Chí Minh | 2 | 9 |
+| [SS004](SS004%20-%20K%E1%BB%B9%20n%C4%83ng%20ngh%E1%BB%81%20nghi%E1%BB%87p) | Kỹ năng nghề nghiệp | 2 | 9.5 |
+
+**HK2 · 2025–2026**: 16 tín chỉ, điểm trung bình **9.6**
+
+| Mã môn | Tên môn học | Tín chỉ | Điểm |
+| --- | --- | :---: | :---: |
+| [CS105](CS105%20-%20%C4%90%E1%BB%93%20h%E1%BB%8Da%20m%C3%A1y%20t%C3%ADnh) | Đồ họa máy tính | 4 | 9.7 |
+| [CS222](CS222%20-%20X%E1%BB%AD%20l%C3%BD%20ng%C3%B4n%20ng%E1%BB%AF%20t%E1%BB%B1%20nhi%C3%AAn%20n%C3%A2ng%20cao) | Xử lý ngôn ngữ tự nhiên nâng cao | 4 | 10.0 |
+| [CS419](CS419%20-%20Truy%20xu%E1%BA%A5t%20th%C3%B4ng%20tin) | Truy xuất thông tin | 4 | 9.5 |
+| [SE365](SE365%20-%20H%E1%BB%8Dc%20s%C3%A2u%20%E1%BB%A9ng%20d%E1%BB%A5ng%20trong%20ph%C3%A1t%20tri%E1%BB%83n%20ph%E1%BA%A7n%20m%E1%BB%81m) | Học sâu ứng dụng trong phát triển phần mềm | 4 | 9.2 |
+
+Số tín chỉ đã học: 117 · Số tín chỉ tích lũy: 125 · Điểm trung bình chung tích lũy: **9.33**
+
+- M: điểm miễn
+- PE231 (Giáo dục thể chất 1): 3 tín chỉ, không tính vào điểm trung bình
+
+</details>
+
+<img src=".github/assets/divider.svg" width="100%" alt="">
+
 ## Repository đồ án & thực hành công khai
 
 Các repository được liên kết trong README của môn học tương ứng. Repository vẫn được lưu trên GitHub để tránh đưa lịch sử git và build artifacts vào bộ tài liệu.
